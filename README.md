@@ -361,8 +361,8 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[]` | object[] |  |
 | `results[].id` | string |  |
 | `results[].url` | string |  |
-| `results[].brand` | object |  |
-| `results[].image` | object |  |
+| `results[].brand` | null |  |
+| `results[].image` | null |  |
 | `results[].title` | string |  |
 | `results[].rating` | integer |  |
 | `results[].attributes` | string[] |  |
